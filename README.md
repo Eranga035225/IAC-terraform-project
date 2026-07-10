@@ -2,6 +2,11 @@
 
 This project demonstrates a complete Infrastructure as Code (IaC) implementation using Terraform to provision and configure AWS resources in an automated and repeatable manner.
 
+<p align="center">
+<img src="architecture.png" width="1000">
+</p>
+
+
 ---
 
 ## 🧩 Architecture Overview
